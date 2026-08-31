@@ -2,11 +2,6 @@
 
 namespace App\Entity;
 
-/**
- * Commande : entite metier, se concentre uniquement sur ce qui
- * lui est propre (prix, reduction). Les champs techniques (id,
- * date de creation) sont herites d'AbstractEntity.
- */
 class Commande extends AbstractEntity
 {
     private float $prixFinal;

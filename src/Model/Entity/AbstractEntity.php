@@ -2,11 +2,6 @@
 
 namespace App\Entity;
 
-/**
- * AbstractEntity : classe mere mutualisant les champs techniques
- * communs a toutes les futures entites du projet (Commande, Produit,
- * Utilisateur, ...) : id et date de creation.
- */
 abstract class AbstractEntity
 {
     protected int $id;
